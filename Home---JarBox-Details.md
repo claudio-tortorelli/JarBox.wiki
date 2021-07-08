@@ -11,11 +11,17 @@ So for each execution the original jar can be updated with data produced by job.
 ### Context
 ### Content
 
+# JarBox file system
 ## Job
+A job is a executable jar "installed" into JarBox.
 
 ### A sample job: More italians!
+### Workspace
+## Context
+## Charun
+## Other...
+META-INF and claudiosoft folders includes Maven metadata and bytecode.
 
-## Charun 
 
 ## Class diagram
 ![uml](https://raw.githubusercontent.com/claudio-tortorelli/JarBox/main/JarBox/uml/uml.png)
