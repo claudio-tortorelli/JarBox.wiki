@@ -1,3 +1,8 @@
+# Why JarBox
+The main purpose that aimed this project is to support 
+- portable data
+...
+
 # How JarBox works
 JarBox is an "enhanced jar" that extract itself into user temporary folder and then execute a job (if it is installed). After job terminates its work JarBox builds a new jar with the updated content and finally launches Charun, the native tool that substitutes the old jar with new one.
 So for each execution the original jar can be updated with data produced by job.
