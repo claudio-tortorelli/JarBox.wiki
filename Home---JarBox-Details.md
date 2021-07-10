@@ -68,7 +68,9 @@ The JarBox project includes some unit tests. They can be used to have a overview
 Tests are done installing MoreItalians job.
 
 - Blackbox
+
 Blackbox test sequence verify all command line parameters.
 
 - Performances
+
 Performance tests check JarBox executions time under different payload size.
