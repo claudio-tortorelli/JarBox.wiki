@@ -72,5 +72,5 @@ Tests are done installing MoreItalians job.
 3. enter `java -jar .\JarBox\target\JarBox-1.0.0-SNAPSHOT.jar [sj]install=.\MoreItalians\target\MoreItalians.zip [sj]main=MoreItalians-1.0.0-SNAPSHOT.jar`
 4. now the JarBox inside target folder was loaded with MoreItalians job, it is started and you can see the new italian it produced
 
-![sample](https://raw.githubusercontent.com/claudio-tortorelli/JarBox/MoreItalians/image/sample.jpg)
+![sample](https://raw.githubusercontent.com/claudio-tortorelli/JarBox/main/MoreItalians/image/sample.jpg)
 
