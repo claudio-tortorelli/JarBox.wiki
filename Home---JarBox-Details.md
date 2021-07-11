@@ -59,14 +59,17 @@ Charun is inspired by etruscan daemon that leaded the souls of the dead to the a
 ## Other...
 META-INF and claudiosoft folders includes manifest, Maven metadata and bytecode.
 
-# Unit test 
+# Test and trial
+## Unit test 
 The JarBox project includes some unit tests. They can be used to have a overview of features too.
 Tests are done installing MoreItalians job.
+- Blackbox: Blackbox test sequence verify all command line parameters.
+- Performances: Performance tests check JarBox executions time under different payload size.
 
-- Blackbox
+## An "Hello World!" step by step
+1. clone and build the full project
+2. open a terminal and enter inside the main project folder (e.g. c:\github\JarBox)
+3. enter `java -jar .\JarBox\target\JarBox-1.0.0-SNAPSHOT.jar [sj]install=.\MoreItalians\target\MoreItalians.zip [sj]main=MoreItalians-1.0.0-SNAPSHOT.jar`
+4. now the JarBox inside target folder was loaded with MoreItalians job, it is started and you can see the new italian it produced
+![uml](https://raw.githubusercontent.com/claudio-tortorelli/JarBox/MoreItalians/image/sample.jpg)
 
-Blackbox test sequence verify all command line parameters.
-
-- Performances
-
-Performance tests check JarBox executions time under different payload size.
