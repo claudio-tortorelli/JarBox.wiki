@@ -47,8 +47,8 @@ The workspace is the subfolder where job input/output can be placed.
 The context folder includes data needed by JarBox to mantains its status (for instance execution counter and job installation status). Moreover the context.txt is aimed to store parameters and environments variable to be passed to Job process.
 
 ## Charun
-Charun is a C native tool that is invoked by JarBox to substitute the original JarBox with the new one built after job execution.
-It is build over several platforms to support different O.S.
+Charun is a C native tool invoked by JarBox. It substitutes the original JarBox jar with the new one built after job execution.
+Since is C, it can be built against several platforms to support different O.S.
 
 Charun is inspired by etruscan daemon that leaded the souls of the dead to the afterlife 
 
