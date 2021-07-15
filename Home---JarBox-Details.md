@@ -24,11 +24,11 @@ While JarBox is exploded to temp folder all involved data are locked to avoid ac
 # Components
 JarBox is mainly composed by following classes
 
-- JarBox: it is the main object. Includes the entry point and directs all flow steps.
-- Identity: static object that supplies all information about JarBox identity itself
-- Params: static bean to store and get command line parameters, needed to control and modify JarBox content
-- Content: it represents the JarBox content like a list of entries (locked or not). Each content entry is a file or a folder inside the temporary folder
-- Context: it is a particular content entry that acts like a wrapper of the context file. 
+- <b>JarBox</b>: it is the main object. Includes the entry point and directs all flow steps.
+- <b>Identity</b>: static object that supplies all information about JarBox identity itself
+- <b>Params</b>: static bean to store and get command line parameters, needed to control and modify JarBox content
+- <b>Content</b>: it represents the JarBox content like a list of entries (locked or not). Each content entry is a file or a folder inside the temporary folder
+- <b>Context</b>: it is a particular content entry that acts like a wrapper of the context file. 
 
 ## Class diagram
 ![uml](https://raw.githubusercontent.com/claudio-tortorelli/JarBox/main/JarBox/uml/uml.png)
@@ -63,8 +63,8 @@ META-INF and claudiosoft folders includes manifest, Maven metadata and bytecode.
 ## Unit test 
 The JarBox project includes some unit tests. They can be used to have a overview of features too.
 Tests are done installing MoreItalians job.
-- Blackbox: Blackbox test sequence verify all command line parameters.
-- Performances: Performance tests check JarBox executions time under different payload size.
+- <b>Blackbox</b>: Blackbox test sequence verify all command line parameters.
+- <b>Performances</b>: Performance tests check JarBox executions time under different payload size.
 
 ## An "Hello World!" step by step
 1. clone and build the full project
